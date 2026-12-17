@@ -1,6 +1,6 @@
 # Tuğrul Arklan
 
-17-year-old independent builder in Antalya, Türkiye. I work on nervous systems from two sides: building hardware for neural interfaces and building digital models of biological brains.
+Independent builder in Antalya, Türkiye. I work on nervous systems from two sides: building hardware for neural interfaces and building digital models of biological brains.
 
 ## Active Projects
 
